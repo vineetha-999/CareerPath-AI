@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    ports: ["8000:8000"]
+    env_file: .env                     # GROQ_API_KEY lives here (never commit .env!)
+  frontend:
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    ports: ["8501:8501"]
+    environment:
+      BACKEND_URL: http://backend:8000 # containers talk to each other by service name
+    depends_on: [backend]

@@ -1,0 +1,14 @@
+{
+  "name": "placement_predictor",
+  "version": "1.0.0",
+  "features": [
+    "cgpa",
+    "internships",
+    "projects",
+    "communication",
+    "certifications"
+  ],
+  "accuracy": 0.797,
+  "f1": 0.848,
+  "trained_at": "2026-12-20T06:13:16"
+}
